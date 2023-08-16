@@ -103,12 +103,6 @@ Plataformas como Trello ou Jira para gerenciamento de tarefas e acompanhamento d
 Encorajamento da participação ativa dos usuários (neste caso, outros estudantes, instrutores) para testar e fornecer feedback sobre o sistema em desenvolvimento.
 Esta metodologia ágil permite uma abordagem flexível e adaptativa, garantindo que os alunos estejam constantemente alinhados com os objetivos do projeto e possam responder rapidamente a mudanças e novos requisitos.
 
-## Avaliação e Participação dos Alunos
-
-Os alunos serão incentivados a participar ativamente da discussão, propondo melhorias, identificando desafios e sugerindo soluções.
-A avaliação será baseada na qualidade das contribuições, engajamento nas discussões e colaboração no desenvolvimento do projeto.
-Atribuição de notas será transparente, considerando a participação individual e em grupo.
-
 ## Cronograma Proposto
 
 Duração Total: 17 semanas (aproximadamente 4 meses)
