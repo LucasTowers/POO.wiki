@@ -18,59 +18,40 @@ O principal objetivo deste projeto é desenvolver um sistema integrado para a ge
 
 **Interface Intuitiva**: Criar uma interface de usuário intuitiva e responsiva, que seja acessível por diversos perfis de usuários, abrangendo desde vendedores até gestores.
 
-Ao final do projeto, espera-se que os alunos tenham desenvolvido um sistema robusto e adaptável, que atenda às necessidades específicas do mercado de autopeças e que possa ser utilizado como referência para futuras implementações no setor.
+Conclusão do Projeto: Ao término do projeto, é esperado que tenha sido desenvolvido um sistema resiliente e flexível, capaz de suprir as necessidades singulares do mercado de peças automotivas, e que possa servir como referência para futuras implementações no setor.
 
 ## Funcionalidades Principais
 **Cadastro e Gerenciamento de Produtos**:
 
-Inclusão, edição e exclusão de peças.
-Categorização de peças por tipo, marca, modelo de veículo, entre outros.
-Inclusão de fotos e descrições detalhadas.
-Definição de preços e descontos.
+Funcionalidade para adicionar, editar e remover produtos. Organização dos itens por categorias, marcas, modelos, e outras características. Inclusão de imagens e descrições detalhadas. Definição de preços e possíveis descontos.
 
-**Controle de Estoque**:
+**Monitoramento de Estoque**:
 
-Registro de entrada e saída de peças.
-Alertas para níveis baixos de estoque.
-Histórico de movimentações.
-Relatórios de peças mais vendidas e menos vendidas.
+Registro de movimentações de entrada e saída de produtos. Alertas configuráveis para níveis baixos de estoque. Histórico completo de transações. Geração de relatórios que destacam os produtos mais e menos comercializados.
 
-**Sistema de Vendas**:
+**Sistema de Transações:**:
 
-Carrinho de compras para facilitar o processo de venda.
-Registro de vendas com emissão de nota fiscal.
-Histórico de vendas por cliente ou período.
-Opções de pagamento (à vista, parcelado, cartão, boleto, etc.).
+Implementação de um carrinho de compras para simplificar o processo de compra. Registro de transações com a opção de emitir faturas. Arquivo das vendas realizadas, possibilitando a visualização por cliente ou intervalo de tempo. Flexibilidade nas formas de pagamento (pagamento integral, parcelamento, cartão, boleto, etc.).
 
-**Cadastro e Gerenciamento de Fornecedores**:
+**Administração de Parceiros de Fornecimento**:
 
-Inclusão, edição e exclusão de fornecedores.
-Registro de pedidos de compra.
-Histórico de compras por fornecedor.
+Capacidade de adicionar, editar e remover fornecedores. Registro de pedidos efetuados. Histórico detalhado de aquisições junto aos fornecedores.
 
-**Cadastro e Gerenciamento de Clientes**:
+**Gestão de Clientes**:
 
-Inclusão, edição e exclusão de clientes.
-Histórico de compras por cliente.
-Opção de fidelidade ou programas de recompensa.
+Opção para incluir, editar e remover clientes. Registro do histórico de compras por cliente. Implementação de programas de fidelidade ou planos de recompensa.
 
 **Relatórios e Análises**:
 
-Relatórios de vendas por período, vendedor ou categoria.
-Análise de lucratividade.
-Previsões de demanda baseadas em históricos de venda.
+Criação de relatórios para análise de transações por período, vendedor ou categoria. Avaliação da lucratividade. Projeções de demanda baseadas em dados históricos.
 
 **Interface de Usuário**:
 
-Dashboards interativos para rápida visualização de indicadores chave.
-Busca rápida de peças por nome, código ou categoria.
-Design responsivo para acesso via dispositivos móveis.
+Desenvolvimento de painéis interativos para uma visualização rápida de indicadores-chave. Facilidade na busca de produtos por nome, código ou categoria. Design responsivo para acesso através de dispositivos móveis.
 
 **Integrações**:
 
-Integração com sistemas de pagamento online.
-Integração com sistemas de contabilidade ou ERP existentes.
-APIs para integração com outros sistemas ou plataformas.
+Integração com plataformas de pagamento online. Possibilidade de conexão com sistemas de contabilidade ou ERP já existentes. Disponibilização de APIs para integração com outras plataformas ou sistemas.
 
 ## Metodologia Ágil para Desenvolvimento do Projeto:
 
